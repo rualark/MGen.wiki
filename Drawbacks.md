@@ -1,0 +1,2 @@
+- Mgen cannot work with exact-length tuplets because all time is divided into steps of small but constant length. Tuplets can be successfully approximated by increasing tpq multiplier
+- Mgen does not support loading musicxml yet. So articulations and techniques are not loaded from score. This can be implemented later.

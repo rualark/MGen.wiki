@@ -1,3 +1,2 @@
 - Mgen cannot work with exact-length tuplets because all time is divided into steps of small but constant length. Tuplets can be successfully approximated by increasing tpq multiplier, but this can lead to portmidi deadlocks.
 - Mgen does not support loading musicxml yet. So articulations and techniques are not loaded from score. This can be implemented later.
-- Mgen currently works only with portmidi MIDI output library, which has issues with large amounts of events and channels. Avoid playing midi files with a lot of voices, avoid high midifile_in_mul parameters, avoid high tempo, avoid high CC_steps

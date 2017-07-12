@@ -1,0 +1,1 @@
+If you get to ScanLeft with p not initialized, this means that "goto skip" is being run unintentionally when task == tEval. This can happen when you create new Fail function, but forget to put "return 0" at its end.

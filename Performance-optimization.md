@@ -2,4 +2,5 @@
 - Disable checking of variable calculation order (undefine DEBUG_CF before building)
 - Disable SAS emulator
 - Disable correction acknowledge (cor_ack = 0 in config)
-- Disable expected rules violation confirmation
+- Disable expected rules violation confirmation +10% performance increase
+- Disable ResizeToWindow

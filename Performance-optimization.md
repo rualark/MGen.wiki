@@ -4,3 +4,4 @@
 - Disable correction acknowledge (cor_ack = 0 in config)
 - Disable expected rules violation confirmation +10% performance increase
 - Disable ResizeToWindow
+- Disable calculate_correlation, calculate_stat, calculate_blocking, calculate_ssf

@@ -3,7 +3,7 @@ Operation system support:
 - For Mac OS and Linux use Fusion with Windows virtual machine
 
 How to install:
-- Download and extract
+- Download and extract MGen
 - Download and install lilypond, associate with *.ly files
 - Download and install Frescobaldi, associate with *.ly files (for developers)
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)

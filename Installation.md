@@ -6,6 +6,7 @@ How to install:
 - Download and extract MGen
 - Download and install lilypond, associate with *.ly files
 - Download and install Frescobaldi, associate with *.ly files (for developers)
+- Download and install Adobe Acrobat Reader to view *.pdf files
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)
 - Download and install MuseScore (or Sibelius), associate with *.mid files (for opening exported midi files)
 

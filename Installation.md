@@ -10,7 +10,7 @@ How to install:
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)
 - Download and install MuseScore (or Sibelius), associate with *.mid files (for opening exported midi files)
 
-Supported virtual instruments (see versions in files in "instruments" folder):
+Supported virtual instruments (see supported versions in files in "instruments" folder):
 - Piano
 - Sample modeling Brass
 - Friedlander Violin 

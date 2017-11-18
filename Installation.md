@@ -8,6 +8,7 @@ How to install:
 - Download and install Microsoft Office to work with *.xlsm files
 - Download and install Frescobaldi, associate with *.ly files (for developers)
 - Download and install Adobe Acrobat Reader to view *.pdf files
+- Download and install LoopMidi to route playback to DAW (or alternative software)
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)
 - Download and install MuseScore (or Sibelius), associate with *.mid files (for opening exported midi files)
 

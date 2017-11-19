@@ -10,7 +10,7 @@ How to install:
 - Download and install Adobe Acrobat Reader to view *.pdf files
 - Download and install LoopMidi to route playback to DAW (or alternative software)
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)
-- Download and install MuseScore (or Sibelius), associate with *.mid files (for opening exported midi files)
+- Download and install Sibelius or Finale, associate with *.mid files (for exporting and importing midi files) MuseScore does not support exporting lyrics into MIDI files
 
 Supported virtual instruments (see supported versions in files in "instruments" folder):
 - Piano

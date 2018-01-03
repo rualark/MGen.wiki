@@ -13,6 +13,7 @@ For virtual instruments to be correctly controlled by MGen, some parameters shou
 - CC_Name = 17: "Portamento velocity threshold"
 
 If you need Ensemble mode, you can also bind:
+
 - CC_Name = 3:  "Ensemble intonation"
 - CC_Name = 4:  "Ensemble L"
 - CC_Name = 5:  "Ensemble R"

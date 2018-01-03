@@ -1,7 +1,6 @@
 For virtual instruments to be correctly controlled by MGen, some parameters should be set 
 
 # Friedlander violin 1.5
-- Unlock (enable dynamic keyswitches)
 - Set vibrato style to Progressive (cannot be controlled due to instrument bug)
 - CC_Name = 6:  "Transition speed lower"
 - CC_Name = 8:  "Transition speed upper"

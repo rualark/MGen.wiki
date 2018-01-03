@@ -9,3 +9,4 @@ For virtual instruments to be correctly controlled by MGen, some parameters shou
 - Bind CC2 to Speed
 - Change keyswitch start to C-1
 - Remove all effects in FX Rack tab
+- Disable "Purge unused samples (disable ksws)

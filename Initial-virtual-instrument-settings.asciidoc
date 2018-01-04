@@ -3,6 +3,7 @@ For virtual instruments to be correctly controlled by MGen, some parameters shou
 # Friedlander violin 1.5
 - Enable Speed control and True legato in Configure tab
 - Set vibrato style to Progressive (cannot be controlled due to instrument bug)
+- Set ensemble right panning (cannot be controlled due to instrument bug)
 - CC_Name = 6:  "Transition speed lower"
 - CC_Name = 8:  "Transition speed upper"
 - CC_Name = 9:  "Solo intonation"

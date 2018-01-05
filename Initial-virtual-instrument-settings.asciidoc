@@ -4,7 +4,7 @@ For virtual instruments to be correctly controlled by MGen, some parameters shou
 - Enable Speed control and True legato in Configure tab
 - Choose velocity control for Shorts dynamics and Portamento speed
 - Set vibrato style to Progressive (cannot be controlled due to instrument bug)
-- Disable Touch OSC in controls
+- Disable Touch OSC in Controls
 - Map CC from configs
 
 # Soundiron Voices of Rapture

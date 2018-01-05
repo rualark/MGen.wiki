@@ -1,7 +1,7 @@
 For virtual instruments to be correctly controlled by MGen, some parameters should be set 
 
 # Embertone Intimate Strings
-- Enable Speed control and True legato in Configure tab
+- Enable Speed control and True legato in Configure tab (for Fischer Viola 1.0 it does not need to be manually set, because it can be automatically controlled)
 - Choose velocity control for Shorts dynamics and Portamento speed
 - Set needed number of instruments in Ensemble page (can leave default)
 - Set vibrato style to Progressive (cannot be controlled due to instrument bug)

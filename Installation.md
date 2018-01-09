@@ -14,5 +14,6 @@ How to install:
 
 Supported virtual instruments (see supported versions in files in "instruments" folder):
 - Piano
-- Sample modeling Brass
-- Friedlander Violin 
+- Brass
+- Solo and ensemble strings
+- Organ

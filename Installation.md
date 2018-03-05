@@ -12,8 +12,8 @@ How to install:
 - Download and install Reaper, Kontakt and virtual instruments (for playback to DAW)
 - Download and install Sibelius or Finale, associate with *.mid files (for exporting and importing midi files) MuseScore and free Finale NotePad do not support exporting lyrics into MIDI files
 
-Supported virtual instruments (see supported versions in files in "instruments" folder):
-- Piano
-- Brass
-- Solo and ensemble strings
-- Organ
+Setup Microsoft Excel:
+- Options - Trust center - allow macros, allow access to VBA model.
+
+
+See supported versions in files in "instruments" folder.

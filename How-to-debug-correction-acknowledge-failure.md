@@ -1,0 +1,1 @@
+If SAS cannot get same results as SWA, this usually means that some scanned subvector cannot be incremented. In this case find subvector that is identical, add one step from SWA, then copy it to test_cc and find which rule blocks it.
